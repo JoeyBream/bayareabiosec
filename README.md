@@ -14,17 +14,25 @@ Static HTML and CSS. No build step, analytics, cookies, or form backend.
 
 Vercel project: `joeybreams-projects/website`, connected to `JoeyBream/bayareabiosec`. The production branch is `main`; pushes to `main` automatically deploy the public site.
 
-Visual thesis: quiet forest green, warm serif typography, spacious editorial layout inspired by Sentio, paired with the published Luma artwork.
+## Updating the next event
 
-Content plan: calendar description and title; existing event introduction; October 27 event and schedule; October 13 event link; host links; calendar Follow link.
+Everything lives in the `<section class="next">` block in `index.html`. From the Luma event page, update:
 
-Interaction thesis: a brief text entrance, subtle artwork zoom, and raised join link on hover. Reduced motion is respected.
+1. The link (`href` on `.event`)
+2. The artwork: save the event's cover image as `assets/event-NN.jpg` (about 800px, JPEG) and point the `img` at it
+3. The title (`.event-title`), date and time (`.event-when`) and place (`.event-where`)
 
-Copy sources checked October 21, 2026:
-- https://luma.com/bay-area-biosec
-- https://luma.com/s1ltny2j
-- https://luma.com/tv0ho16s
+Or paste the Luma link to Claude and ask it to update the next event. When there's no upcoming event, point the block at the calendar (https://luma.com/bay-area-biosec) instead.
 
-All visible wording comes from those published pages. Upcoming, Past, Events, Follow and Request to Join are existing Luma labels. Decorative arrows are the only additional symbols. The event artwork is downloaded from the October 27 listing. No Ralston event copy has been invented.
+## Design
 
-Reference: https://sentioai.org (layout inspiration only).
+Sketch-driven, one page: title + blurb with a rotating feature image, next event, past speakers' logos, hosts and contact.
+
+- Type: at most three sizes per font, set as variables at the top of `style.css` (`--small`, `--body`, `--lead` for Fira Sans; `--heading`, `--heading-lg`, `--title` for Newake). Use those rather than adding new sizes.
+- Colours: brand green `#0d6c4c`, near-black `#0a120c` (event bar, rules, hovers), white type.
+- Fonts (self-hosted, subset to basic Latin): Newake for headings (`assets/fonts/newake.woff2`, licensed from Indieground; keep the full font files out of the repo) and Fira Sans Light/Medium for body text and buttons (OFL). Fira Sans has no → glyph in its Latin subset, so arrows are inline SVG.
+- Feature images: `assets/feature/*.png` are 1-bit black-and-white drawings (dithered where they have shading) shown with `mix-blend-mode: multiply`, so the white drops out into the green. A one-line script picks one at random on each load. To add one, make it 1-bit at about 900px, save it as PNG, and add its name to the list in `index.html`.
+- Speaker logos: `assets/logos/`, drawn as CSS masks (near-black `#0a120c`, white on hover), so any dark-on-transparent SVG or PNG works. Each link sets `--logo` to its file.
+- No animations, no external requests. Whole page is about 200 KB.
+
+Sources: https://luma.com/bay-area-biosec, https://luma.com/s1ltny2j, https://luma.com/tv0ho16s

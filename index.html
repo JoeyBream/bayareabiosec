@@ -5,40 +5,56 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bay Area Biosecurity</title>
   <meta name="description" content="Casual meetup for people working on biosecurity and pandemic preparedness in the SF Bay Area.">
-  <meta name="theme-color" content="#101c18">
+  <meta name="theme-color" content="#0d6c4c">
+  <link rel="preload" href="assets/fonts/newake.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header><a href="https://luma.com/bay-area-biosec">Bay Area Biosecurity</a><nav><a href="#about">About Event</a><a href="#events">Events</a><a href="https://luma.com/bay-area-biosec">Follow <span aria-hidden="true">↗</span></a></nav></header>
+  <header class="hero">
+    <img class="feature" id="feature" alt="">
+    <script>var f=['microscope','respirator','vials'];var n=f[Math.random()*f.length|0],e=document.getElementById('feature');e.src='assets/feature/'+n+'.webp';e.dataset.f=n</script>
+    <noscript><img class="feature" data-f="microscope" src="assets/feature/microscope.webp" alt=""></noscript>
+    <a class="follow" aria-label="Follow on Luma" href="https://luma.com/bay-area-biosec">Follow<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <div class="hero-text">
+      <h1>Bay Area<br>Biosecurity</h1>
+      <p>Casual meetup for people working on biosecurity and pandemic preparedness in the SF Bay Area. Think: pandemic prevention technology, evaluating AI for biorisks, better KYC for synthetic DNA.</p>
+    </div>
+  </header>
+
   <main>
-    <section class="hero">
-      <p class="eyebrow">San Francisco, CA</p>
-      <h1>Bay Area<br><em>Biosecurity</em></h1>
-      <p class="intro">Casual meetup for people working on biosecurity and pandemic preparedness in the SF Bay Area.</p>
-      <a class="text-link" href="https://luma.com/bay-area-biosec">Follow <span aria-hidden="true">↗</span></a>
-      <div class="orbital" aria-hidden="true"><i></i><i></i><i></i></div>
+    <!-- Next event: update the link, artwork, title, date and place from the Luma event page. -->
+    <section class="next">
+      <h2>Next event</h2>
+      <a class="event" href="https://luma.com/s1ltny2j">
+        <img src="assets/event-03.jpg" width="800" height="800" alt="Bay Area Biosecurity Lightning Talks 03 artwork" loading="lazy">
+        <span class="event-info">
+          <strong class="event-title">Lightning Talks 03</strong>
+          <span class="event-when">Tuesday 27 October, 7–9:30pm</span>
+          <span class="event-where">San Francisco</span>
+          <span class="button">RSVP on Luma</span>
+        </span>
+      </a>
     </section>
-    <section id="about" class="about section">
-      <h2>About Event</h2>
-      <p>We're hosting a meetup for people working on biosecurity in the Bay Area. Think: pandemic prevention technology, evaluating AI for biorisks, better KYC for synthetic DNA.</p>
+
+    <section>
+      <h2>Past speakers from</h2>
+      <ul class="logos">
+        <li><a href="https://securebio.org" style="--logo:url(assets/logos/securebio.svg)"><img src="assets/logos/securebio.svg" alt="SecureBio" loading="lazy"></a></li>
+        <li><a href="https://hadrian.org" style="--logo:url(assets/logos/hadrian.svg)"><img src="assets/logos/hadrian.svg" alt="Hadrian Biodefense" loading="lazy"></a></li>
+        <li><a href="https://latch.bio" style="--logo:url(assets/logos/latch.svg)"><img src="assets/logos/latch.svg" alt="LatchBio" loading="lazy"></a></li>
+        <li><a href="https://aerolamp.net" style="--logo:url(assets/logos/aerolamp.png)"><img src="assets/logos/aerolamp.png" alt="Aerolamp" class="tall" loading="lazy"></a></li>
+        <li><a href="https://radicalnumerics.ai" style="--logo:url(assets/logos/radical.svg)"><img src="assets/logos/radical.svg" alt="Radical Numerics" loading="lazy"></a></li>
+      </ul>
     </section>
-    <section id="events" class="events section">
-      <h2>Events</h2>
-      <article class="next-event">
-        <a class="artwork" href="https://luma.com/s1ltny2j"><img src="assets/event-03.jpg" width="800" height="800" alt="Bay Area Biosecurity Lightning Talks 03"></a>
-        <div class="event-detail">
-          <p class="eyebrow">Upcoming</p>
-          <h3><a href="https://luma.com/s1ltny2j">Bay Area Biosecurity<br>Lightning Talks 03</a></h3>
-          <p class="date">Tuesday 27 October<br>19:00 - 21:30</p>
-          <p>San Francisco, CA</p>
-          <a class="button" href="https://luma.com/s1ltny2j">Request to Join <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <div class="schedule"><h3>Schedule:</h3><div><p><time>7:00 - 7:30</time> Meet and mingle</p><p><time>7:30 - 8:30</time> Lightning talks + Q&amp;A</p><p><time>8:30 - 9:30</time> Snacks and discussions</p></div></div>
-      <div class="past"><p class="eyebrow">Past</p><a href="https://luma.com/tv0ho16s"><span>Bay Area Biosecurity Lightning Talks 02</span><span>Tuesday 13 October <span aria-hidden="true">↗</span></span></a></div>
+
+    <section>
+      <h2>Hosted by</h2>
+      <p class="hosts">
+        <a href="https://tessa.fyi">Tessa Alexanian</a>
+        <a href="https://joeybream.com/">Joey Bream</a>
+        <a class="contact" href="mailto:team@bayareabiosec.org">Get in touch</a>
+      </p>
     </section>
-    <section class="hosts section"><h2>Hosted By</h2><p><a href="https://www.linkedin.com/in/tessaalexanian">Tessa Alexanian</a><br><a href="https://www.linkedin.com/in/joseph-bream-">Joey Bream</a></p></section>
   </main>
-  <footer><span>Bay Area Biosecurity</span><a href="https://luma.com/bay-area-biosec">Follow <span aria-hidden="true">↗</span></a></footer>
 </body>
 </html>

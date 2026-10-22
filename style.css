@@ -1,2 +1,80 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
-:root{color-scheme:dark;--bg:#101c18;--ink:#f2f0e7;--muted:#aebcb3;--line:#3b4a42;--accent:#c8e5bd}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'DM Sans',sans-serif}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:7px}header,footer{margin:0 4vw;padding:23px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:13px}header>a{font-weight:600}nav{display:flex;gap:30px}nav a,footer a{transition:color .2s}nav a:hover,footer a:hover{color:var(--accent)}.hero{position:relative;isolation:isolate;overflow:hidden;min-height:660px;padding:70px 24px 85px;text-align:center}.eyebrow,h2{font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase}.hero .eyebrow{color:var(--muted);margin:0 0 23px}h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(75px,9.6vw,132px);letter-spacing:-.035em;line-height:.91;margin:0 0 34px}h1 em{font-weight:400;color:var(--accent)}.intro{max-width:620px;margin:0 auto 28px;font-family:'Instrument Serif',Georgia,serif;font-size:29px;line-height:1.3}.text-link{display:inline-block;border-bottom:1px solid var(--accent);padding:7px 0;font-size:14px}.text-link span{margin-left:35px}.orbital{position:absolute;inset:40px -250px auto auto;width:600px;height:600px;z-index:-1;opacity:.16;transform:rotate(-25deg);pointer-events:none}.orbital i{position:absolute;inset:0;border:1px solid #c8e5bd;border-radius:50%}.orbital i:nth-child(2){inset:45px -45px;transform:rotate(35deg)}.orbital i:nth-child(3){inset:95px -95px;transform:rotate(65deg)}.section{max-width:1000px;margin:0 auto;border-top:1px solid var(--line);padding:60px 0}h2{margin:0;color:var(--muted)}.about,.hosts{display:grid;grid-template-columns:1fr 3fr;gap:45px}.about>p{font-family:'Instrument Serif',Georgia,serif;font-size:35px;line-height:1.35;margin:0}.events>h2{margin-bottom:38px}.next-event{display:grid;grid-template-columns:1fr 1.15fr;gap:65px;align-items:center}.artwork{display:block;overflow:hidden}.artwork img{width:100%;height:auto;display:block;transition:transform .5s}.artwork:hover img{transform:scale(1.025)}.event-detail>.eyebrow{color:var(--accent);margin:0 0 22px}h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:38px;line-height:1.15;margin:0 0 25px}.date{font-size:18px;line-height:1.65}.event-detail>p:not(.eyebrow){color:var(--muted)}.button{display:inline-flex;gap:55px;align-items:center;background:var(--accent);color:#14221b;padding:13px 21px;margin-top:15px;font-size:14px;transition:background .2s,transform .2s}.button:hover{background:#e2f4d9;transform:translateY(-2px)}.schedule{display:grid;grid-template-columns:1fr 2fr;border-top:1px solid var(--line);padding:35px 0;margin-top:40px;gap:30px}.schedule h3{font-size:26px}.schedule p{margin:0 0 12px;color:var(--muted);font-size:14px}.schedule time{display:inline-block;min-width:130px;color:var(--ink)}.past{padding-top:25px;border-top:1px solid var(--line)}.past>.eyebrow{color:var(--muted);margin:0 0 22px}.past>a{display:flex;justify-content:space-between;gap:20px;font-size:15px}.past>a>span:last-child{color:var(--muted)}.hosts p{font-family:'Instrument Serif',Georgia,serif;font-size:30px;margin:0}.hosts a:hover{color:var(--accent)}footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted);padding:28px 0;margin-top:30px}.hero h1,.hero .intro{animation:arrive .7s both}.hero .intro{animation-delay:.12s}@keyframes arrive{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media(max-width:1100px){.section{margin-left:7vw;margin-right:7vw}.next-event{gap:35px}}@media(max-width:640px){header,footer{margin:0 6vw}header{font-size:11px}nav{gap:18px}nav a:first-child{display:none}.hero{min-height:590px;padding:85px 24px 65px}h1{font-size:78px}.intro{font-size:25px;max-width:330px}.orbital{right:-450px}.section{padding:38px 0}.about,.hosts{grid-template-columns:1fr;gap:22px}.about>p{font-size:29px}.next-event{grid-template-columns:1fr;gap:30px}.artwork{max-width:420px}.event-detail h3{font-size:36px}.schedule{grid-template-columns:1fr;gap:0}.schedule time{min-width:118px}.past>a{flex-direction:column;gap:10px}.hosts p{font-size:28px}footer{font-size:11px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+@font-face{font-family:Newake;src:url(assets/fonts/newake.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Fira Sans';src:url(assets/fonts/fira-sans-300.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Fira Sans';src:url(assets/fonts/fira-sans-500.woff2) format('woff2');font-weight:500;font-display:swap}
+
+/* Type scale: three sizes per font, nothing else.
+   Fira Sans: --small (buttons), --body, --lead (hero intro).
+   Newake: --heading (section headings), --heading-lg (event title), --title (site title). */
+:root{--small:16px;--body:20px;--lead:26px;--heading:34px;--heading-lg:56px;--title:clamp(56px,8.5vw,112px);--green:#0d6c4c;--bar:#0a120c;--ink:#fff;--soft:#d3e8de;--line:rgba(255,255,255,.35)}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--green);color:var(--ink);font:300 var(--body)/1.55 'Fira Sans',system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.arrow{width:.9em;height:.9em;vertical-align:-.1em;margin-left:.35em}
+
+/* Hero */
+.hero{position:relative;min-height:min(560px,82vh);display:flex;align-items:center}
+.hero-text{position:relative;z-index:1;width:100%;max-width:1100px;margin:0 auto;padding:96px 32px 48px}
+h1{font:400 var(--title)/.92 Newake,Impact,sans-serif;text-transform:uppercase;margin:0 0 28px}
+.hero-text p{max-width:44ch;margin:0;color:var(--soft);font-size:var(--lead);line-height:1.4}
+.feature{position:absolute;right:-6vw;top:-90px;height:calc(100% + 70px);width:auto;max-width:72vw;object-fit:contain;object-position:right top;mix-blend-mode:multiply;opacity:.85;pointer-events:none}
+/* Sized by height so tall and wide drawings fill the hero alike, ending just above the event bar. */
+.feature[data-f=microscope]{top:-33px;height:calc(100% + 165px);right:-2vw}
+.feature[data-f=respirator]{top:-95px;height:calc(100% + 99px);right:-1vw}
+.feature[data-f=vials]{top:-66px;height:calc(100% + 50px);right:-2vw}
+
+/* Buttons: solid white, near-black on hover */
+.follow,.button{background:var(--ink);color:var(--bar);font-size:var(--small);font-weight:500;text-decoration:none;padding:12px 20px}
+.follow{position:absolute;top:32px;right:32px;z-index:2;padding:9px 16px}
+
+/* Sections */
+main{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 32px}
+section{border-top:2px solid var(--bar);padding:48px 0}
+h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transform:uppercase;margin:0 0 28px}
+
+.next{border-top:0;border-image:conic-gradient(var(--bar) 0 0) fill 0//0 100vw}
+.next+section{border-top:0}
+.event{display:grid;grid-template-columns:180px 1fr;gap:40px;align-items:center;text-decoration:none;color:var(--soft)}
+.event img{width:100%;height:auto;display:block}
+.event-info{display:block}
+.event .event-title{display:block;color:var(--ink);font-size:var(--heading-lg);margin-bottom:12px}
+.event-where::before{content:"·";margin:0 .6em}
+.button{display:table;margin-top:20px}
+
+.logos{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:28px 48px}
+/* Logos are drawn as masks so they take any colour: near-black, white on hover. The img stays for size and alt text. */
+.logos a{display:block;background:var(--bar);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+.logos img{display:block;height:30px;width:auto;opacity:0}
+.logos img.tall{height:38px}
+
+.hosts{display:flex;flex-wrap:wrap;gap:12px 40px;margin:0}
+.hosts a{text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:6px}
+.contact{margin-left:auto}
+
+/* Hover only where a pointer can hover, so taps don't leave buttons stuck dark. */
+@media(hover:hover){
+  .follow:hover,.button:hover,.event:hover .button{background:var(--bar);color:var(--ink)}
+  .next .button:hover,.next .event:hover .button{background:var(--green)}
+  .event:hover .event-title{color:var(--green)}
+  .logos a:hover{background:var(--ink)}
+  .hosts a:hover{text-decoration-color:var(--bar)}
+}
+.logos a:focus-visible{background:var(--ink)}
+
+@media(max-width:720px){
+  :root{--body:18px;--lead:21px;--heading:28px;--heading-lg:36px;--title:clamp(44px,14vw,72px)}
+  main{padding-left:16px;padding-right:16px}
+  .hero{min-height:0}
+  .hero-text{padding:120px 16px 32px}
+  /* Translucent green panel so the paragraph reads over the drawing. */
+  .hero-text p{background:color-mix(in srgb,var(--green) 82%,transparent);box-shadow:0 0 0 10px color-mix(in srgb,var(--green) 82%,transparent)}
+  .feature,.feature[data-f]{top:-20px;right:-35vw;width:120vw;height:auto;max-width:none}
+  .feature[data-f=microscope]{top:5px;right:-43vw;width:146vw}
+  .feature[data-f=respirator]{top:-95px;right:-35vw;width:134vw}
+  .feature[data-f=vials]{top:-32px;right:-22vw;width:143vw}
+  .follow{top:16px;right:16px}
+  .event{grid-template-columns:1fr;gap:24px}
+  .event img{max-width:200px}
+  .contact{margin-left:0}
+}
