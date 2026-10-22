@@ -12,7 +12,7 @@ Static HTML and CSS. No build step, analytics, cookies, or form backend.
 - Preview locally with `python3 -m http.server 8765`, then open http://localhost:8765.
 - Open a pull request for review before merging to `main`.
 
-Vercel project: `joeybreams-projects/website`. The Git integration deploys updates from `main` once connected.
+Vercel project: `joeybreams-projects/website`, connected to `JoeyBream/bayareabiosec`. The production branch is `main`; pushes to `main` automatically deploy the public site.
 
 Visual thesis: quiet forest green, warm serif typography, spacious editorial layout inspired by Sentio, paired with the published Luma artwork.
 
