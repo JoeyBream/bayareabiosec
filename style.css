@@ -39,6 +39,7 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
 .event img{width:100%;height:auto;display:block}
 .event-info{display:block}
 .event .event-title{display:block;color:var(--ink);font-size:var(--heading-lg);margin-bottom:12px}
+.event-where{white-space:nowrap}
 .event-where::before{content:"·";margin:0 .6em}
 .button{display:table;margin-top:20px}
 
@@ -76,5 +77,7 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
   .follow{top:16px;right:16px}
   .event{grid-template-columns:1fr;gap:24px}
   .event img{max-width:200px}
+  .event-where{display:block}
+  .event-where::before{content:none}
   .contact{margin-left:0}
 }
