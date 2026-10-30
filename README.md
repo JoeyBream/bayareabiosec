@@ -19,10 +19,12 @@ Vercel project: `joeybreams-projects/website`, connected to `JoeyBream/bayareabi
 Everything lives in the `<section class="next">` block in `index.html`. From the Luma event page, update:
 
 1. The link (`href` on `.event`)
-2. The artwork: save the event's cover image as `assets/event-NN.jpg` (about 800px, JPEG) and point the `img` at it
+2. The artwork: save the event's cover image as `assets/event-NN.jpg` (about 480px, JPEG) and point the `img` at it
 3. The title (`.event-title`), date and time (`.event-when`) and place (`.event-where`)
 
 Or paste the Luma link to Claude and ask it to update the next event. When there's no upcoming event, point the block at the calendar (https://luma.com/bay-area-biosec) instead.
+
+When an event ends, add it to the top of `past-events.html` (newest first) with its date, Luma link, artwork and talks. Keep its artwork in `assets/` at about 480px.
 
 ## Design
 
