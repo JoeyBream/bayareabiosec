@@ -56,6 +56,7 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
 /* Section heading with a link on the right, both in the heading font. */
 .section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 24px;margin-bottom:28px}
 .section-head h2{margin:0}
+.speakers{border-top:0}
 .more{white-space:nowrap}
 
 /* Past events page */
@@ -63,7 +64,7 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:72px}
 .home,.more{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transform:uppercase;text-decoration:none}
 .page-head .follow{position:static;flex-shrink:0}
-.page-title{font:400 var(--heading-lg)/1 Newake,Impact,sans-serif;text-transform:uppercase;margin:0 0 20px}
+.page-title{font:400 var(--heading-lg)/1 Newake,Impact,sans-serif;text-transform:uppercase;margin:0}
 .page-head p{max-width:44ch;margin:0;color:var(--bar);font-size:var(--lead);line-height:1.4}
 /* Events alternate: odd ones sit on a full-width near-black band. */
 .past{display:grid;grid-template-columns:180px 1fr;gap:40px;align-items:start;border-top:0}
@@ -79,7 +80,23 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
 .who strong{font-weight:500}
 .past:nth-child(odd) .who{color:var(--soft)}
 /* After a near-black band the footer's rule would show as a 2px ledge, so drop it. */
-.past:nth-child(odd) + .site-foot{border-top:0}
+.past:nth-child(odd) + .site-foot,.next + .site-foot{border-top:0}
+
+/* Season 1 strip (homepage): posters link to each event on the archive. */
+.season .section-head .button{margin:0}
+.posters{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.posters a{display:block;text-decoration:none;color:var(--soft)}
+.posters img{display:block;width:100%;height:auto;margin-bottom:12px}
+.posters strong{display:block;color:var(--ink);font-weight:500}
+.season-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px}
+.season-title h2{margin:0}
+.season-hosts{margin:0;color:var(--soft)}
+.season-hosts a,.season-head a{text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:6px}
+
+/* Season header (archive): full-width near-black band. */
+.season-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px;padding:40px 0;border-image:conic-gradient(var(--bar) 0 0) fill 0//0 100vw}
+.season-head h2{font-size:var(--heading-lg);margin:0}
+.season-head p{margin:0;color:var(--soft);text-align:right}
 .contact{margin-left:auto}
 
 /* Hover only where a pointer can hover, so taps don't leave buttons stuck dark. */
@@ -91,6 +108,8 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
   .hosts a:hover{text-decoration-color:var(--bar)}
   .past h2 a:hover{text-decoration-color:var(--ink)}
   .more:hover,.home:hover{color:var(--bar)}
+  .posters a:hover strong{color:var(--green)}
+  .season-hosts a:hover,.season-head a:hover{text-decoration-color:var(--ink)}
 }
 .logos a:focus-visible{background:var(--ink)}
 
@@ -110,7 +129,6 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
   .event img{max-width:200px}
   .event-where{display:block}
   .event-where::before{content:none}
-  .contact{margin-left:0}
   .page-head{padding:16px 16px 32px}
   .topbar{margin-bottom:48px}
   .past{grid-template-columns:1fr;gap:12px}
@@ -119,4 +137,8 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
   .speakers .section-head{display:contents}
   .speakers h2{margin-bottom:28px}
   .speakers .more{order:1;margin-top:32px}
+  .posters{grid-template-columns:1fr 1fr;gap:20px 16px}
+  .season-head{display:block}
+  .season-head h2{margin-bottom:12px}
+  .season-head p{text-align:left}
 }

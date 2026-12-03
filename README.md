@@ -14,6 +14,12 @@ Static HTML and CSS. No build step, analytics, cookies, or form backend.
 
 Vercel project: `joeybreams-projects/website`, connected to `JoeyBream/bayareabiosec`. The production branch is `main`; pushes to `main` automatically deploy the public site.
 
+## Between seasons
+
+While there's no upcoming event, the homepage shows a Season 1 poster strip (`<section class="next season">`) with a "Follow on Luma for Season 2" button. Each poster links to that event on `past-events.html` (`#s1-01` … `#s1-04`). The Season 1 hosts are credited in that block and in the archive's season header, since future seasons may have different hosts. The site footer is a general "Get in touch".
+
+When the next event is announced, replace the Season 1 strip with a Next event block (below). Git history has the last one, from commit `13c27f6`.
+
 ## Updating the next event
 
 Everything lives in the `<section class="next">` block in `index.html`. From the Luma event page, update:
@@ -24,7 +30,7 @@ Everything lives in the `<section class="next">` block in `index.html`. From the
 
 Or paste the Luma link to Claude and ask it to update the next event. When there's no upcoming event, point the block at the calendar (https://luma.com/bay-area-biosec) instead.
 
-When an event ends, add it to the top of `past-events.html` (newest first) with its date, Luma link, artwork and talks. Keep its artwork in `assets/` at about 480px.
+When an event ends, add it to the top of its season on `past-events.html` (newest first) with an id, date, Luma link, title and talks. Start a new season with another `season-head` block.
 
 ## Design
 
