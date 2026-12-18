@@ -84,6 +84,7 @@ h2,.event-title{font:400 var(--heading)/1 Newake,Impact,sans-serif;text-transfor
 
 /* Season 1 strip (homepage): posters link to each event on the archive. */
 .season .section-head .button{margin:0}
+.season-links{display:flex;flex-wrap:wrap;gap:12px}
 .section-head:last-child{margin-bottom:0}
 .season .section-head{align-items:center}
 .posters{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
